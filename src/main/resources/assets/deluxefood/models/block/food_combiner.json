@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "deluxefood:block/food_combiner_front",
+    "down": "deluxefood:block/food_combiner_top",
+    "up": "deluxefood:block/food_combiner_top",
+    "north": "deluxefood:block/food_combiner_front",
+    "south": "deluxefood:block/food_combiner_side",
+    "west": "deluxefood:block/food_combiner_side",
+    "east": "deluxefood:block/food_combiner_side"
+  }
+}
